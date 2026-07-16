@@ -1,0 +1,13 @@
+schema_version: 1
+preferences:
+  default_language: en
+  layout:
+    mode: auto
+    preferred_pages: 2
+    show_summary: false
+    show_second_page_header: false
+    min_body_font_pt: 10
+    show_academic_projects: true
+    show_coursework: true
+    show_languages: true
+records: []

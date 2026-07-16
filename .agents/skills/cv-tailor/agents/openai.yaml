@@ -1,0 +1,4 @@
+interface:
+  display_name: "CV Tailor"
+  short_description: "Verified Turkish and English CV tailoring"
+  default_prompt: "Use $cv-tailor to build or tailor an ATS-friendly CV from my verified profile."

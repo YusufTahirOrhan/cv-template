@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "canonical": "templates/canonical/tr/cv-master.typ",
+      "copy": "jobs/example-company-role/template/canonical/tr/cv-master.typ",
+      "sha256": "9b4151f495ab9f6405ed5d46d670d6202055c3428ed29c27d6bd54e4014dc70f"
+    },
+    {
+      "canonical": "templates/canonical/tr/cv-master.md",
+      "copy": "jobs/example-company-role/template/canonical/tr/cv-master.md",
+      "sha256": "b0065e79864462791e194ee4a60f9534ec4badbda2c3ff784ccd0c796221466a"
+    },
+    {
+      "canonical": "templates/canonical/tr/labels.yaml",
+      "copy": "jobs/example-company-role/template/canonical/tr/labels.yaml",
+      "sha256": "5b8d2a79a74136f6d2457a4833b6896088b4f9b24dbd717360aa3391ca504dfb"
+    },
+    {
+      "canonical": "templates/canonical/en/cv-master.typ",
+      "copy": "jobs/example-company-role/template/canonical/en/cv-master.typ",
+      "sha256": "d83730479b33035c55732ff1f75d91da88daec2e090dbc401fb50417cd5508ef"
+    },
+    {
+      "canonical": "templates/canonical/en/cv-master.md",
+      "copy": "jobs/example-company-role/template/canonical/en/cv-master.md",
+      "sha256": "4959b6581732dd794926586f8bf33be082a3456173a8b04e86ca09df4a82cac4"
+    },
+    {
+      "canonical": "templates/canonical/en/labels.yaml",
+      "copy": "jobs/example-company-role/template/canonical/en/labels.yaml",
+      "sha256": "8e3c6f1b0b74cba845aabf4f42fa66c24ecfcfe510b4e6c844a69a81749aa247"
+    },
+    {
+      "canonical": "templates/shared/components.typ",
+      "copy": "jobs/example-company-role/template/shared/components.typ",
+      "sha256": "d60644f322431f8b07259ebfad91e87f9d3b39d0114a08de0d341539a82402e4"
+    },
+    {
+      "canonical": "templates/shared/theme.typ",
+      "copy": "jobs/example-company-role/template/shared/theme.typ",
+      "sha256": "f3a1c220af047bfd9fc2efbe40aecbc2709bf088bdf569b7fd9b577d80d679b0"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "language": "en",
+  "is_example": true,
+  "job_slug": "example-company-role",
+  "draft_file": "draft-en.md",
+  "approval_file": "approval-en.json",
+  "layout": {
+    "mode": "two_page",
+    "preferred_pages": 2,
+    "show_summary": false,
+    "show_second_page_header": false,
+    "min_body_font_pt": 10,
+    "show_academic_projects": true,
+    "show_coursework": true,
+    "show_languages": true
+  },
+  "person": {
+    "full_name": "Example Candidate",
+    "headline": "Software Engineer",
+    "contacts": [
+      {"label": "Example City"},
+      {"label": "candidate@example.com", "uri": "mailto:candidate@example.com"},
+      {"label": "Portfolio", "uri": "https://example.com"}
+    ]
+  },
+  "summary": "",
+  "experience": [
+    {
+      "role": "Software Engineer",
+      "organization": "Example Company",
+      "date": "2024 - 2026",
+      "location": "Example City",
+      "bullets": [
+        "Built documented API services with Python and PostgreSQL for a fictional product workflow.",
+        "Added automated tests and repeatable local development tasks for the service.",
+        "Collaborated through code review and concise technical documentation."
+      ]
+    },
+    {
+      "role": "Junior Software Engineer",
+      "organization": "Example Company",
+      "date": "2022 - 2024",
+      "location": "Example City",
+      "bullets": [
+        "Maintained small web features and resolved reproducible defects.",
+        "Documented setup steps and data assumptions for future contributors."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Example Project",
+      "context": "Academic example",
+      "links": [{"label": "Project", "uri": "https://example.com"}],
+      "bullets": [
+        "Implemented a small data-processing prototype and documented its assumptions.",
+        "Compared deterministic test cases and summarized observed tradeoffs without invented metrics."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Example Degree",
+      "institution": "Example University",
+      "date": "2018 - 2022",
+      "location": "",
+      "details": []
+    }
+  ],
+  "coursework": ["Software Design", "Databases", "Distributed Systems"],
+  "skills": [
+    {"category": "Programming", "items": ["Python", "SQL", "JavaScript"]},
+    {"category": "Backend and Data", "items": ["REST APIs", "PostgreSQL", "Docker"]}
+  ],
+  "languages": [
+    {"name": "English", "proficiency": "Professional working proficiency"}
+  ],
+  "traceability": [
+    {"pointer": "/person/full_name", "origin": "profile", "profile_ids": ["example-person"]},
+    {"pointer": "/person/headline", "origin": "job_target", "profile_ids": []},
+    {"pointer": "/person/contacts/0/label", "origin": "profile", "profile_ids": ["example-person"]},
+    {"pointer": "/person/contacts/1/label", "origin": "profile", "profile_ids": ["example-person"]},
+    {"pointer": "/person/contacts/1/uri", "origin": "profile", "profile_ids": ["example-person"]},
+    {"pointer": "/person/contacts/2/label", "origin": "profile", "profile_ids": ["example-person"]},
+    {"pointer": "/person/contacts/2/uri", "origin": "profile", "profile_ids": ["example-person"]},
+    {"pointer": "/experience/0/role", "origin": "profile", "profile_ids": ["example-experience-1"]},
+    {"pointer": "/experience/0/organization", "origin": "profile", "profile_ids": ["example-experience-1"]},
+    {"pointer": "/experience/0/date", "origin": "profile", "profile_ids": ["example-experience-1"]},
+    {"pointer": "/experience/0/location", "origin": "profile", "profile_ids": ["example-experience-1"]},
+    {"pointer": "/experience/0/bullets/0", "origin": "profile", "profile_ids": ["example-claim-exp-1"]},
+    {"pointer": "/experience/0/bullets/1", "origin": "profile", "profile_ids": ["example-claim-exp-2"]},
+    {"pointer": "/experience/0/bullets/2", "origin": "profile", "profile_ids": ["example-claim-exp-3"]},
+    {"pointer": "/experience/1/role", "origin": "profile", "profile_ids": ["example-experience-2"]},
+    {"pointer": "/experience/1/organization", "origin": "profile", "profile_ids": ["example-experience-2"]},
+    {"pointer": "/experience/1/date", "origin": "profile", "profile_ids": ["example-experience-2"]},
+    {"pointer": "/experience/1/location", "origin": "profile", "profile_ids": ["example-experience-2"]},
+    {"pointer": "/experience/1/bullets/0", "origin": "profile", "profile_ids": ["example-claim-exp-4"]},
+    {"pointer": "/experience/1/bullets/1", "origin": "profile", "profile_ids": ["example-claim-exp-5"]},
+    {"pointer": "/projects/0/name", "origin": "profile", "profile_ids": ["example-project"]},
+    {"pointer": "/projects/0/context", "origin": "profile", "profile_ids": ["example-project"]},
+    {"pointer": "/projects/0/links/0/label", "origin": "profile", "profile_ids": ["example-project"]},
+    {"pointer": "/projects/0/links/0/uri", "origin": "profile", "profile_ids": ["example-project"]},
+    {"pointer": "/projects/0/bullets/0", "origin": "profile", "profile_ids": ["example-claim-project-1"]},
+    {"pointer": "/projects/0/bullets/1", "origin": "profile", "profile_ids": ["example-claim-project-2"]},
+    {"pointer": "/education/0/degree", "origin": "profile", "profile_ids": ["example-education"]},
+    {"pointer": "/education/0/institution", "origin": "profile", "profile_ids": ["example-education"]},
+    {"pointer": "/education/0/date", "origin": "profile", "profile_ids": ["example-education"]},
+    {"pointer": "/coursework/0", "origin": "profile", "profile_ids": ["example-claim-education-1"]},
+    {"pointer": "/coursework/1", "origin": "profile", "profile_ids": ["example-claim-education-1"]},
+    {"pointer": "/coursework/2", "origin": "profile", "profile_ids": ["example-claim-education-1"]},
+    {"pointer": "/skills/0/category", "origin": "profile", "profile_ids": ["example-skill-programming"]},
+    {"pointer": "/skills/0/items/0", "origin": "profile", "profile_ids": ["example-skill-programming"]},
+    {"pointer": "/skills/0/items/1", "origin": "profile", "profile_ids": ["example-skill-programming"]},
+    {"pointer": "/skills/0/items/2", "origin": "profile", "profile_ids": ["example-skill-programming"]},
+    {"pointer": "/skills/1/category", "origin": "profile", "profile_ids": ["example-skill-platform"]},
+    {"pointer": "/skills/1/items/0", "origin": "profile", "profile_ids": ["example-skill-platform"]},
+    {"pointer": "/skills/1/items/1", "origin": "profile", "profile_ids": ["example-skill-platform"]},
+    {"pointer": "/skills/1/items/2", "origin": "profile", "profile_ids": ["example-skill-platform"]},
+    {"pointer": "/languages/0/name", "origin": "profile", "profile_ids": ["example-language"]},
+    {"pointer": "/languages/0/proficiency", "origin": "profile", "profile_ids": ["example-language"]}
+  ],
+  "expected_pages": 2,
+  "expected_text": [
+    "Example Candidate",
+    "Software Engineer",
+    "PROFESSIONAL EXPERIENCE",
+    "Software Engineer | Example Company",
+    "ACADEMIC PROJECTS",
+    "Example Project",
+    "EDUCATION",
+    "Example Degree | Example University",
+    "TECHNICAL SKILLS",
+    "LANGUAGES"
+  ],
+  "expected_links": [
+    "mailto:candidate@example.com",
+    "https://example.com"
+  ]
+}

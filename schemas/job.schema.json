@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "job.schema.json",
+  "title": "Job analysis",
+  "type": "object",
+  "required": ["schema_version", "job", "responsibilities", "required_skills", "preferred_skills"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "job": {
+      "type": "object",
+      "required": ["slug", "company", "role", "language", "tailoring_level"],
+      "properties": {
+        "slug": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "company": {"type": "string", "minLength": 1},
+        "role": {"type": "string", "minLength": 1},
+        "language": {"enum": ["tr", "en"]},
+        "tailoring_level": {"enum": ["minimal", "focused", "specialized"]}
+      }
+    },
+    "responsibilities": {"$ref": "#/$defs/requirements"},
+    "required_skills": {"$ref": "#/$defs/requirements"},
+    "preferred_skills": {"$ref": "#/$defs/requirements"}
+  },
+  "$defs": {
+    "requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "text", "status", "matched_profile_ids"],
+        "properties": {
+          "id": {"type": "string"},
+          "text": {"type": "string"},
+          "status": {"enum": ["matched", "partial", "unmet", "needs_confirmation"]},
+          "matched_profile_ids": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    }
+  }
+}

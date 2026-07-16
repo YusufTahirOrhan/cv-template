@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "job": {
+    "slug": "example-company-role",
+    "company": "Example Company",
+    "role": "Software Engineer",
+    "language": "en",
+    "tailoring_level": "minimal"
+  },
+  "responsibilities": [
+    {
+      "id": "responsibility-1",
+      "text": "Build maintainable API services.",
+      "status": "matched",
+      "matched_profile_ids": ["example-claim-exp-1"]
+    },
+    {
+      "id": "responsibility-2",
+      "text": "Write automated tests and documentation.",
+      "status": "matched",
+      "matched_profile_ids": ["example-claim-exp-2", "example-claim-exp-3"]
+    }
+  ],
+  "required_skills": [
+    {
+      "id": "required-1",
+      "text": "Python, SQL, REST APIs, and PostgreSQL",
+      "status": "matched",
+      "matched_profile_ids": ["example-skill-programming", "example-skill-platform"]
+    }
+  ],
+  "preferred_skills": [
+    {
+      "id": "preferred-1",
+      "text": "Clear written collaboration",
+      "status": "matched",
+      "matched_profile_ids": ["example-claim-exp-3"]
+    }
+  ]
+}

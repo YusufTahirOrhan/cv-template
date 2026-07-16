@@ -1,0 +1,158 @@
+schema_version: 1
+records:
+  - id: example-person
+    type: person
+    verified: true
+    needs_confirmation: false
+    approved_for_cv: true
+    source_ids: [example-source]
+    confidentiality: public
+    full_name: Example Candidate
+    location: Example City
+    email: candidate@example.com
+    portfolio: https://example.com
+  - id: example-experience-1
+    type: experience
+    verified: true
+    needs_confirmation: false
+    approved_for_cv: true
+    source_ids: [example-source]
+    confidentiality: public
+    organization: Example Company
+    role_en: Software Engineer
+    role_tr: Yazılım Mühendisi
+    date: 2024 - 2026
+    location: Example City
+    claims:
+      - id: example-claim-exp-1
+        verified: true
+        needs_confirmation: false
+        approved_for_cv: true
+        source_ids: [example-source]
+        confidentiality: public
+        wording_en: Built documented API services with Python and PostgreSQL for a fictional product workflow.
+        wording_tr: Hayalî bir ürün akışı için Python ve PostgreSQL ile dokümante edilmiş API servisleri geliştirdi.
+      - id: example-claim-exp-2
+        verified: true
+        needs_confirmation: false
+        approved_for_cv: true
+        source_ids: [example-source]
+        confidentiality: public
+        wording_en: Added automated tests and repeatable local development tasks for the service.
+        wording_tr: Servis için otomatik testler ve tekrarlanabilir yerel geliştirme görevleri ekledi.
+      - id: example-claim-exp-3
+        verified: true
+        needs_confirmation: false
+        approved_for_cv: true
+        source_ids: [example-source]
+        confidentiality: public
+        wording_en: Collaborated through code review and concise technical documentation.
+        wording_tr: Kod inceleme ve kısa teknik dokümantasyon yoluyla ekip çalışmasına katkı sağladı.
+  - id: example-experience-2
+    type: experience
+    verified: true
+    needs_confirmation: false
+    approved_for_cv: true
+    source_ids: [example-source]
+    confidentiality: public
+    organization: Example Company
+    role_en: Junior Software Engineer
+    role_tr: Yazılım Mühendisi
+    date: 2022 - 2024
+    location: Example City
+    claims:
+      - id: example-claim-exp-4
+        verified: true
+        needs_confirmation: false
+        approved_for_cv: true
+        source_ids: [example-source]
+        confidentiality: public
+        wording_en: Maintained small web features and resolved reproducible defects.
+        wording_tr: Küçük web özelliklerinin bakımını yaptı ve tekrarlanabilir hataları giderdi.
+      - id: example-claim-exp-5
+        verified: true
+        needs_confirmation: false
+        approved_for_cv: true
+        source_ids: [example-source]
+        confidentiality: public
+        wording_en: Documented setup steps and data assumptions for future contributors.
+        wording_tr: Sonraki katkı sağlayanlar için kurulum adımlarını ve veri varsayımlarını belgeledi.
+  - id: example-project
+    type: project
+    verified: true
+    needs_confirmation: false
+    approved_for_cv: true
+    source_ids: [example-source]
+    confidentiality: public
+    name: Example Project
+    context_en: Academic example
+    context_tr: Akademik örnek
+    url: https://example.com
+    claims:
+      - id: example-claim-project-1
+        verified: true
+        needs_confirmation: false
+        approved_for_cv: true
+        source_ids: [example-source]
+        confidentiality: public
+        wording_en: Implemented a small data-processing prototype and documented its assumptions.
+        wording_tr: Küçük bir veri işleme prototipi geliştirdi ve varsayımlarını belgeledi.
+      - id: example-claim-project-2
+        verified: true
+        needs_confirmation: false
+        approved_for_cv: true
+        source_ids: [example-source]
+        confidentiality: public
+        wording_en: Compared deterministic test cases and summarized observed tradeoffs without invented metrics.
+        wording_tr: Belirli test senaryolarını karşılaştırdı ve gözlenen ödünleşimleri uydurma metrik kullanmadan özetledi.
+  - id: example-education
+    type: education
+    verified: true
+    needs_confirmation: false
+    approved_for_cv: true
+    source_ids: [example-source]
+    confidentiality: public
+    institution: Example University
+    degree_en: Example Degree
+    degree_tr: Örnek Derece
+    date: 2018 - 2022
+    claims:
+      - id: example-claim-education-1
+        verified: true
+        needs_confirmation: false
+        approved_for_cv: true
+        source_ids: [example-source]
+        confidentiality: public
+        wording_en: "Coursework: Software Design, Databases, Distributed Systems"
+        wording_tr: "Dersler: Yazılım Tasarımı, Veritabanları, Dağıtık Sistemler"
+  - id: example-skill-programming
+    type: skill_group
+    verified: true
+    needs_confirmation: false
+    approved_for_cv: true
+    source_ids: [example-source]
+    confidentiality: public
+    category_en: Programming
+    category_tr: Programlama
+    items: [Python, SQL, JavaScript]
+  - id: example-skill-platform
+    type: skill_group
+    verified: true
+    needs_confirmation: false
+    approved_for_cv: true
+    source_ids: [example-source]
+    confidentiality: public
+    category_en: Backend and Data
+    category_tr: Backend ve Veri
+    items: [REST APIs, PostgreSQL, Docker]
+  - id: example-language
+    type: language
+    verified: true
+    needs_confirmation: false
+    approved_for_cv: true
+    source_ids: [example-source]
+    confidentiality: public
+    name_en: English
+    name_tr: İngilizce
+    proficiency_en: Professional working proficiency
+    proficiency_tr: Profesyonel çalışma yetkinliği

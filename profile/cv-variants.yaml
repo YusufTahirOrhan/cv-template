@@ -1,0 +1,20 @@
+schema_version: 1
+variants:
+  - id: canonical
+    description: Full verified profile with minimal tailoring.
+    enabled: true
+  - id: backend-platform
+    description: Optional specialized variant; requires explicit user request.
+    enabled: false
+  - id: systems-embedded
+    description: Optional specialized variant; requires explicit user request.
+    enabled: false
+  - id: game-xr
+    description: Optional specialized variant; requires explicit user request.
+    enabled: false
+  - id: ai-infrastructure
+    description: Optional specialized variant; requires explicit user request.
+    enabled: false
+  - id: data-analytics
+    description: Optional specialized variant; requires explicit user request.
+    enabled: false

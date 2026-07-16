@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "profile.schema.json",
+  "title": "CV profile document",
+  "type": "object",
+  "required": ["schema_version"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "records": {"type": "array", "items": {"$ref": "#/$defs/record"}},
+    "sources": {"type": "array", "items": {"$ref": "#/$defs/source"}},
+    "preferences": {"type": "object"},
+    "variants": {"type": "array"}
+  },
+  "additionalProperties": true,
+  "$defs": {
+    "record": {
+      "type": "object",
+      "required": ["id", "verified", "needs_confirmation", "approved_for_cv", "source_ids", "confidentiality"],
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "verified": {"type": "boolean"},
+        "needs_confirmation": {"type": "boolean"},
+        "approved_for_cv": {"type": "boolean"},
+        "source_ids": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+        "confidentiality": {"enum": ["public", "internal", "confidential"]},
+        "superseded": {"type": "boolean"},
+        "duplicate": {"type": "boolean"},
+        "exclude_from_cv": {"type": "boolean"},
+        "measurement": {
+          "type": "object",
+          "required": ["value", "context", "limitations", "approved_wording"],
+          "properties": {
+            "value": {"type": ["string", "number"]},
+            "context": {"type": "string", "minLength": 1},
+            "limitations": {"type": "string", "minLength": 1},
+            "approved_wording": {"type": "string", "minLength": 1}
+          }
+        },
+        "claims": {"type": "array", "items": {"$ref": "#/$defs/record"}}
+      },
+      "additionalProperties": true
+    },
+    "source": {
+      "type": "object",
+      "required": ["id", "path", "sha256", "lineage_id"],
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "path": {"type": "string", "minLength": 1},
+        "sha256": {"type": "string", "pattern": "^[0-9a-fA-F]{64}$"},
+        "lineage_id": {"type": "string", "minLength": 1}
+      },
+      "additionalProperties": true
+    }
+  }
+}

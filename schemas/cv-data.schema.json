@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cv-data.schema.json",
+  "title": "Rendered CV data",
+  "type": "object",
+  "required": ["schema_version", "language", "layout", "person", "experience", "projects", "education", "skills", "languages", "traceability"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "language": {"enum": ["tr", "en"]},
+    "is_example": {"type": "boolean"},
+    "layout": {
+      "type": "object",
+      "required": ["mode", "preferred_pages", "show_summary", "show_second_page_header", "min_body_font_pt", "show_academic_projects", "show_coursework", "show_languages"],
+      "properties": {
+        "mode": {"enum": ["auto", "one_page", "two_page"]},
+        "preferred_pages": {"enum": [1, 2]},
+        "show_summary": {"type": "boolean"},
+        "show_second_page_header": {"type": "boolean"},
+        "min_body_font_pt": {"type": "number", "minimum": 10},
+        "show_academic_projects": {"type": "boolean"},
+        "show_coursework": {"type": "boolean"},
+        "show_languages": {"type": "boolean"}
+      }
+    },
+    "person": {
+      "type": "object",
+      "required": ["full_name", "headline", "contacts"],
+      "properties": {
+        "full_name": {"type": "string", "minLength": 1},
+        "headline": {"type": "string"},
+        "contacts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["label"],
+            "properties": {"label": {"type": "string"}, "uri": {"type": "string"}}
+          }
+        }
+      }
+    },
+    "summary": {"type": "string"},
+    "experience": {"type": "array"},
+    "projects": {"type": "array"},
+    "education": {"type": "array"},
+    "coursework": {"type": "array", "items": {"type": "string"}},
+    "skills": {"type": "array"},
+    "languages": {"type": "array"},
+    "traceability": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["pointer"],
+        "properties": {
+          "pointer": {"type": "string", "pattern": "^/"},
+          "profile_ids": {"type": "array", "items": {"type": "string"}},
+          "origin": {"enum": ["profile", "job_target"]}
+        }
+      }
+    },
+    "expected_text": {"type": "array", "items": {"type": "string"}},
+    "expected_links": {"type": "array", "items": {"type": "string"}}
+  }
+}

@@ -1,0 +1,26 @@
+# Personal inputs and generated artifacts
+inputs/old-cvs/*
+!inputs/old-cvs/README.md
+inputs/supporting-documents/*
+!inputs/supporting-documents/README.md
+outputs/*
+!outputs/.gitkeep
+
+# Python and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Local environments and temporary files
+.venv/
+venv/
+tmp/
+*.new
+*.tmp
+
+# OS/editor artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
